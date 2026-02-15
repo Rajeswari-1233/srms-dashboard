@@ -1,0 +1,37 @@
+[
+  {
+    "roll": 4,
+    "name": "Rohan",
+    "marks": 77
+  },
+  {
+    "roll": 44,
+    "name": "Minu",
+    "marks": 88
+  },
+  {
+    "roll": 101,
+    "name": "Alice",
+    "marks": 89
+  },
+  {
+    "roll": 67,
+    "name": "Rajeswari Daliya",
+    "marks": 98
+  },
+  {
+    "roll": 34,
+    "name": "John",
+    "marks": 98
+  },
+  {
+    "roll": 45,
+    "name": "Ajay",
+    "marks": 99
+  },
+  {
+    "roll": 12,
+    "name": "Daivik",
+    "marks": 78
+  }
+]

@@ -1,0 +1,23 @@
+
+{% extends "base.html" %}
+{% block content %}
+<section class="cards">
+  <div class="card">
+    <h2>Total Students</h2>
+    <div class="big">{{ total }}</div>
+    <p>Stored in a Linked List</p>
+  </div>
+  <div class="card">
+    <h2>Algorithms</h2>
+    <ul class="bullets">
+      <li>Merge Sort for Rank List (O(n log n))</li>
+      <li>Binary Search by Roll (O(log n))</li>
+      <li>Hash Index prevents duplicates (O(1))</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>Quick Start</h2>
+    <button onclick="window.location.href='/students'">Open Students</button>
+  </div>
+</section>
+{% endblock %}

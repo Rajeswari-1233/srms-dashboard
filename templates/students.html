@@ -1,0 +1,49 @@
+
+{% extends "base.html" %}
+{% block content %}
+<section class="form-grid">
+  <div class="card">
+    <h2>Add Student</h2>
+    <form id="addForm">
+      <label>Roll Number</label>
+      <input type="number" name="roll" required>
+      <label>Name</label>
+      <input type="text" name="name" required>
+      <label>Marks</label>
+      <input type="number" name="marks" min="0" max="100" required>
+      <button type="submit">Add</button>
+      <p class="muted" id="addMsg"></p>
+    </form>
+  </div>
+
+  <div class="card">
+    <h2>Search by Roll (Binary Search)</h2>
+    <form id="searchForm">
+      <label>Roll Number</label>
+      <input type="number" name="roll" required>
+      <button type="submit">Search</button>
+    </form>
+    <pre id="searchResult" class="muted"></pre>
+  </div>
+</section>
+
+<section class="card">
+  <div class="row space-between">
+    <h2>Rank List (Merge Sorted by Marks ↓)</h2>
+    <button id="refreshBtn">Refresh</button>
+  </div>
+  <table id="studentsTable">
+    <thead>
+      <tr>
+        <th># Rank</th>
+        <th>Roll</th>
+        <th>Name</th>
+        <th>Marks</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Filled by JS -->
+    </tbody>
+  </table>
+</section>
+{% endblock %}
